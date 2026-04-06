@@ -8,5 +8,29 @@
 
 <h1>Sistema de Entregas</h1>
 
+<h2>Login</h2>
+
+<input type="text" id="usuario" placeholder="Usuário">
+<input type="password" id="senha" placeholder="Senha">
+
+<button onclick="login()">Entrar</button>
+
+<div id="sistema" style="display:none;">
+  <h2>Bem-vindo ao sistema</h2>
+</div>
+
+<script>
+function login() {
+  let usuario = document.getElementById("usuario").value;
+  let senha = document.getElementById("senha").value;
+
+  if (usuario === "admin" && senha === "12345678") {
+    document.getElementById("sistema").style.display = "block";
+  } else {
+    alert("Usuário ou senha incorretos");
+  }
+}
+</script>
+
 </body>
 </html>
